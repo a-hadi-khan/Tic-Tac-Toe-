@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="./0f73753b-5e8c-4739-9e15-0b55d93cec5b.jpeg" type="image/x-icon">
+</head>
+<body>
+
+  <h1>Tic Tac Toe ❌⭕</h1>
+
+  <div class="options">
+    <button onclick="setMode('friend')" class="btn blue">Play vs Friend</button>
+    <button onclick="setMode('computer')" class="btn green">Play vs Computer</button>
+  </div>
+
+  <div class="status" id="status">Choose a mode to start</div>
+
+  <div class="board" id="board">
+    <div class="cell" onclick="makeMove(0)"></div>
+    <div class="cell" onclick="makeMove(1)"></div>
+    <div class="cell" onclick="makeMove(2)"></div>
+    <div class="cell" onclick="makeMove(3)"></div>
+    <div class="cell" onclick="makeMove(4)"></div>
+    <div class="cell" onclick="makeMove(5)"></div>
+    <div class="cell" onclick="makeMove(6)"></div>
+    <div class="cell" onclick="makeMove(7)"></div>
+    <div class="cell" onclick="makeMove(8)"></div>
+  </div>
+
+  <button class="btn red" onclick="resetGame()">Restart</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
